@@ -1,0 +1,7 @@
+set follow-fork-mode child
+set detach-on-fork on
+break evp_cipher_get_asn1_aead_params
+break CMS_decrypt
+run
+bt
+quit

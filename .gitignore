@@ -1,0 +1,45 @@
+# Compiled binaries (not source files)
+*.o
+*.a
+*.so
+pwn_*
+poc_*
+trigger_*
+service_daemon
+!*.c
+!*.h
+vuln_service
+
+# Generated payloads
+*.p12
+*.der
+*.bin
+*.pdf
+*.eml
+
+# Keys/Certs (should be generated locally)
+*.pem
+*.key
+
+# Temp files
+*.log
+*.txt
+!requirements.txt
+!CMakeLists.txt
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+.cursor/
